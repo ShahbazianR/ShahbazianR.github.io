@@ -22,6 +22,35 @@ for c in courses:
     def link(name,url):
         return f'<a target="_blank" rel="noopener noreferrer" href="{escape(url)}">{escape(name)}</a>'
     title=escape(c['title'])
+    guide=c.pop('guide', None)
+    if guide:
+        labels={'Microsoft Teams channel':'Canale Teams','UniPa e-learning course':'Piattaforma e-learning'}
+        platforms=''.join(link(labels.get(name,name),url) for name,url in links if url.startswith('https://'))
+        files=''.join(f'<li>{link(name,url)}</li>' for name,url in links if url.startswith('../'))
+        downloads=f'<section><h2>Materiali</h2><ul>{files}</ul></section>' if files else ''
+        units=''.join(f'<li><h3>{escape(topic)}</h3><p>{escape(body)}</p></li>' for topic,body in guide['units'])
+        records=[]
+        for name,chair,unit in guide['refs']:
+            url=catalogue.split('?')[0]+f'?idCattedra={int(chair)}&idInsegnamento={int(unit)}&pagina=insegnamento'
+            records.append(f'<li>{link(name,url)}</li>')
+        Path(f'courses/{slug}.html').write_text(f"""<!doctype html>
+<html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title} · Reza Shahbazian</title><link rel="stylesheet" href="../css/style.css">
+<meta name="description" content="{escape(guide['lead'])}">
+<body><nav class="subnav">{link('Reza Shahbazian','../index.html')}{link('Tutti i corsi','../index.html#teaching')}</nav>
+<main class="lesson guide"><div class="label">Università di Palermo · 2026/27</div>
+<h1>{title}</h1><p class="track">{escape(guide['subtitle'])}</p>
+<p class="lead">{escape(guide['lead'])}</p>
+<div class="platforms">{platforms}</div>
+<section><h2>Percorso di studio</h2><ol>{units}</ol></section>
+<aside><div class="label">Esempio pratico</div><h2>{escape(guide['example'])}</h2><p>{escape(guide['body'])}</p></aside>
+{downloads}
+<section><h2>Programma ufficiale</h2>
+<p>Per il programma e le modalità d’esame, consulta la scheda di trasparenza del tuo curriculum sul portale UniPa.</p>
+<ul>{''.join(records)}<li>{link('Altri curricula e anni accademici',catalogue)}</li></ul>
+<p>Per domande sul corso, scrivi a {link('Reza Shahbazian','mailto:reza.shahbazian@unipa.it?subject='+quote(c['title']))}.</p></section>
+</main></body></html>""")
+        continue
     label='Current' if c['current'] else str(c['year'])
     university=escape(c['university'])
     tracks=''.join(f'<li>{escape(t)}</li>' for t in c.get('tracks',[]))

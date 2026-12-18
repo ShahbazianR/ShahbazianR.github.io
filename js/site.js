@@ -1,10 +1,5 @@
 const $ = s => document.querySelector(s)
 const escapeHTML = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
-const orbit = $('#orbits')
-for(let i=0;i<34;i++){
-  const angle=i*5.3
-  orbit.innerHTML+=`<g transform="rotate(${angle})"><ellipse rx="207" ry="134"/>${[2,12,23,32].includes(i)?'<circle cx="207" r="4"/>':''}${[5,17,28].includes(i)?'<circle cx="-207" r="3"/>':''}</g>`
-}
 const menu=$('#menu')
 function toggleMenu(open){
   menu.setAttribute('aria-expanded',String(open))
@@ -17,6 +12,7 @@ const navLinks=document.querySelectorAll('nav a[href^="#"]:not(.brand)')
 function highlight(){
   let current=navLinks[0]
   for(const link of navLinks) if($(link.hash).getBoundingClientRect().top<150) current=link
+  if(scrollY+innerHeight>=document.documentElement.scrollHeight-2)current=navLinks[navLinks.length-1]
   navLinks.forEach(link=>link.classList.toggle('active',link===current))
 }
 addEventListener('scroll',highlight)
@@ -103,3 +99,52 @@ if(!hasFilms&&location.protocol==='file:'){
   $('#filmFeature a').textContent='Preview film collections'
 }
 $('#updates').innerHTML=news.map(n=>`<div class="course"><time>${escapeHTML(n.date)}</time><div>${n.link?`<a target="_blank" rel="noopener noreferrer" href="${escapeHTML(n.link)}">${escapeHTML(n.title)}</a>`:escapeHTML(n.title)}</div></div>`).join('')
+
+// Keep all profile sections readable without scripting and in print.
+const profileIndex=$('.profile-index')
+const profileLinks=[...profileIndex.querySelectorAll('a')]
+profileIndex.setAttribute('role','tablist')
+function selectProfile(current){
+  for(const link of profileLinks){
+    const active=link===current
+    link.setAttribute('aria-selected',String(active))
+    link.tabIndex=active?0:-1
+    $(link.hash).hidden=!active
+  }
+  highlight()
+}
+function syncProfile(){
+  const target=profileLinks.find(a=>a.hash===location.hash)
+  selectProfile(target||profileLinks[0])
+  if(target)profileIndex.scrollIntoView({block:'start'})
+}
+profileLinks.forEach((link,i)=>{
+  const panel=$(link.hash)
+  link.id='tab-'+panel.id
+  link.setAttribute('role','tab')
+  link.setAttribute('aria-controls',panel.id)
+  panel.setAttribute('role','tabpanel')
+  panel.setAttribute('aria-labelledby',link.id)
+  panel.tabIndex=0
+  link.onclick=e=>{
+    if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return
+    e.preventDefault()
+    selectProfile(link)
+    if(location.hash!==link.hash)history.replaceState(null,'',link.hash)
+  }
+  link.onkeydown=e=>{
+    const moves={ArrowDown:i+1,ArrowRight:i+1,ArrowUp:i-1,ArrowLeft:i-1,Home:0,End:profileLinks.length-1}
+    if(!Object.hasOwn(moves,e.key))return
+    e.preventDefault()
+    const next=profileLinks[(moves[e.key]+profileLinks.length)%profileLinks.length]
+    next.focus()
+    next.click()
+  }
+})
+function profileOrientation(){
+  profileIndex.setAttribute('aria-orientation',matchMedia('(max-width:900px)').matches?'horizontal':'vertical')
+}
+profileOrientation()
+addEventListener('resize',profileOrientation)
+addEventListener('hashchange',syncProfile)
+syncProfile()

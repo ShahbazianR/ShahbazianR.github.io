@@ -9,7 +9,43 @@
         "Microsoft Teams channel",
         "https://teams.microsoft.com/l/team/19%3AwuRzyDdzDIZeZFuYhgOuQ7wZqTTvMYPcwYOwu6JdIaY1%40thread.tacv2/conversations?groupId=08428493-76da-43f0-8ca4-ce5bd98d5e14&tenantId=bf17c3fc-3ccd-4f1e-8546-88fa851bad99"
       ]
-    ]
+    ],
+    "guide": {
+      "subtitle": "Lab Informatica · Lettere e Studi filosofici e storici · 3 CFU",
+      "lead": "Che cosa cambia quando chiedi a un modello linguistico di riscrivere un testo? In laboratorio confronti diverse versioni dello stesso brano per capire dove cambiano il tono, il significato e la voce di chi scrive.",
+      "units": [
+        [
+          "Dal testo ai dati",
+          "Esamina come un computer rappresenta i caratteri e conta le parole. Confronta la frequenza di un termine con il significato che assume nel brano."
+        ],
+        [
+          "Istruzioni e riscrittura",
+          "Definisci il destinatario, il registro e i vincoli di una riscrittura. Modifica una sola istruzione alla volta e osserva quali passaggi cambiano."
+        ],
+        [
+          "Lettura critica delle risposte",
+          "Confronta le affermazioni del modello con il testo originale. Distingui le citazioni dalle parafrasi e segnala le aggiunte prive di riscontro."
+        ],
+        [
+          "Generare un testo o eseguire un compito",
+          "Confronta un assistente che propone una bozza con un agente che può compiere azioni. Individua i passaggi in cui serve una verifica umana."
+        ]
+      ],
+      "example": "Un autore del passato davanti a un problema di oggi",
+      "body": "Parti da un brano, sperimenta un cambio di stile e applica il punto di vista dell’autore a una questione contemporanea, come la privacy digitale. Annota le istruzioni usate e spiega dove la risposta ti sembra fedele al testo e dove se ne allontana.",
+      "refs": [
+        [
+          "13272 · Laboratorio di informatica umanistica, Lettere · 3 CFU",
+          219974,
+          221970
+        ],
+        [
+          "14116 · Abilità informatiche e telematiche · 3 CFU",
+          182989,
+          186912
+        ]
+      ]
+    }
   },
   {
     "id": "informatica",
@@ -21,7 +57,43 @@
         "Microsoft Teams channel",
         "https://teams.microsoft.com/l/team/19%3Ah8Kx6WavDV7hwB7gsj3azmQ6V-hAqLeEi_UumHzOq-M1%40thread.tacv2/conversations?groupId=41a8c524-39b6-45df-a935-0ed6b471cc01&tenantId=bf17c3fc-3ccd-4f1e-8546-88fa851bad99"
       ]
-    ]
+    ],
+    "guide": {
+      "subtitle": "Informatica per il design e discipline delle arti · 6–12 CFU secondo il curriculum",
+      "lead": "Come si racconta un luogo con immagini, suoni e parole? Segui il percorso di un contenuto digitale dalla registrazione al montaggio. Il programma e il peso delle attività pratiche variano in base al curriculum.",
+      "units": [
+        [
+          "Immagini e colore",
+          "Confronta due esportazioni della stessa fotografia. Osserva i dettagli che si perdono quando riduci la risoluzione o aumenti la compressione e prova a correggere l’immagine con GIMP."
+        ],
+        [
+          "Suono e registrazione",
+          "Leggi una forma d’onda e uno spettrogramma. Usa Audacity per isolare un rumore, regolare il livello della voce e confrontare il risultato con la registrazione originale."
+        ],
+        [
+          "Video e montaggio",
+          "Scegli risoluzione, frequenza dei fotogrammi e formato di esportazione. Prova a far iniziare la voce prima del cambio di inquadratura e valuta come cambia il ritmo del racconto."
+        ],
+        [
+          "Fonti, autorialità e web",
+          "Verifica le licenze dei materiali, prepara i crediti e rendi riconoscibili i contributi prodotti con l’IA. Esplora come presentare il lavoro in una pagina HTML con CSS e JavaScript."
+        ]
+      ],
+      "example": "Palermo e la Sicilia in un cortometraggio",
+      "body": "Un esempio dalle lezioni di Informatica umanistica è il racconto di un luogo o di una tradizione siciliana. Dalla ricerca delle fonti si passa alla sceneggiatura, alla scelta delle riprese e al montaggio di voce, immagini e sottotitoli.",
+      "refs": [
+        [
+          "23962 · Informatica per il design · 6 CFU",
+          184983,
+          189168
+        ],
+        [
+          "24593 · Informatica per le arti visive e performative, Arte · 12 CFU",
+          198052,
+          201967
+        ]
+      ]
+    }
   },
   {
     "id": "data",
@@ -41,7 +113,38 @@
         "Microsoft Teams channel",
         "https://teams.microsoft.com/l/team/19%3AQxCfVqc0jODhx5mMcs-e0_cSAPKWQY7ecoE8E4PAFEo1%40thread.tacv2/conversations?groupId=f4d0db22-0d5c-43eb-8467-2a6db856d140&tenantId=bf17c3fc-3ccd-4f1e-8546-88fa851bad99"
       ]
-    ]
+    ],
+    "guide": {
+      "subtitle": "Digital Humanities per l’industria culturale · Modulo da 6 CFU di Intelligent Data Analysis (12 CFU)",
+      "lead": "Quanti libri di un autore compaiono in un catalogo? La risposta cambia se conti le opere, le edizioni o le singole copie. Imparerai a definire cosa rappresenta ogni riga prima di interrogare i dati e interpretare i risultati.",
+      "units": [
+        [
+          "Progettare una base di dati",
+          "Distingui autori, opere ed edizioni. Traduci un diagramma entità-relazione in tabelle e scegli chiavi e vincoli che evitino duplicazioni e collegamenti ambigui."
+        ],
+        [
+          "Interrogare le tabelle con SQL",
+          "Collega le tabelle con JOIN e raggruppa i risultati con GROUP BY. Verifica perché lo stesso titolo può comparire più volte e quando ha senso contarlo una sola volta."
+        ],
+        [
+          "Conservare e preparare i dati",
+          "Confronta archivi relazionali, sistemi NoSQL e servizi cloud. In Google Colab usa Python e pandas per esaminare valori mancanti, formati incoerenti e duplicati."
+        ],
+        [
+          "Comunicare i risultati",
+          "Costruisci grafici esplorativi e scegli quali includere in un report o in una dashboard. Documenta i filtri, le fonti e le scelte di pulizia per rendere l’analisi riproducibile nel rispetto della privacy."
+        ]
+      ],
+      "example": "Un catalogo di classici della letteratura",
+      "body": "Analizza il catalogo prima e dopo la rimozione dei duplicati. Confronta i conteggi per autore e spiega quali differenze dipendono dai dati disponibili. Un autore poco rappresentato nel catalogo potrebbe aver scritto molte altre opere.",
+      "refs": [
+        [
+          "21503 · Data Analytics and Storage · 6 CFU",
+          195360,
+          198790
+        ]
+      ]
+    }
   },
   {
     "id": "networks",
@@ -57,7 +160,38 @@
         "Microsoft Teams channel",
         "https://teams.microsoft.com/l/team/19%3AXhK8cYeeyroz5K6PgHpyo2WEoocGklopB-0RO55YxrU1%40thread.tacv2/conversations?groupId=7f79fb69-fef7-4102-ab5b-bddd67e38d6a&tenantId=bf17c3fc-3ccd-4f1e-8546-88fa851bad99"
       ]
-    ]
+    ],
+    "guide": {
+      "subtitle": "Reti di calcolatori e Internet / Programmazione web · Digital Humanities per l’industria culturale · 6 CFU",
+      "lead": "Che cosa succede tra il momento in cui digiti l’indirizzo di un archivio digitale e quello in cui appare una fotografia? Segui la richiesta attraverso la rete e scopri come il browser costruisce la pagina.",
+      "units": [
+        [
+          "Come viaggiano i dati",
+          "Usa i modelli OSI e TCP/IP per distinguere i compiti dei diversi livelli. Segui un pacchetto dalla rete locale a una rete remota attraverso indirizzi IP, sottoreti e router."
+        ],
+        [
+          "Dal nome del sito al server",
+          "Ricostruisci la ricerca di un indirizzo tramite DNS e lo scambio di richieste e risposte tra browser e server. Distingui un problema di connessione da una risorsa mancante."
+        ],
+        [
+          "Struttura e accessibilità della pagina",
+          "Organizza titoli, immagini e collegamenti in HTML. Con CSS adatta il contenuto a schermi diversi e verifica che la pagina si possa usare anche da tastiera."
+        ],
+        [
+          "Dati esterni e pubblicazione",
+          "Usa JavaScript per aggiornare il contenuto della pagina a partire dai dati di un’API. Esamina le richieste negli strumenti del browser e gestisci le versioni del sito con Git e GitHub."
+        ]
+      ],
+      "example": "Una fotografia che non si carica",
+      "body": "La scheda di un archivio si apre, ma manca la fotografia. Controlla l’indirizzo dell’immagine nel codice HTML e cerca la richiesta nel pannello Rete del browser. Se il server risponde con 404, verifica il percorso e il nome del file.",
+      "refs": [
+        [
+          "22792 · Reti di calcolatori e Internet / Programmazione web · 6 CFU",
+          220527,
+          222516
+        ]
+      ]
+    }
   },
   {
     "id": "llm",

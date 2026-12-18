@@ -106,6 +106,11 @@ const courses = [
 ];
 const news = [
   {
+    "date": "2027",
+    "title": "Senior Program Committee Member for ECAI 2027 in Athens",
+    "link": "https://eurai.org/ecai"
+  },
+  {
     "date": "2026",
     "title": "Designing the digital research environment for ReMedY at the University of Palermo",
     "link": "https://erc-remedy.unipa.it/team/"
