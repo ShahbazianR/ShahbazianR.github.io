@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Hybrid knowledge-guided reinforcement learning with adaptive variable neighborhood search for dynamic multi-depot electric vehicle routing problems",
+    "authors": "Narges Movahedkor, Reza Shahbazian, and Francesca Guerriero.",
+    "journal": "Expert Systems with Applications",
+    "year": 2026,
+    "doi": "10.1016/j.eswa.2026.132238",
+    "code": "",
+    "bib": "@article{movahedkor2026hybrid, title={Hybrid knowledge-guided reinforcement learning with adaptive variable neighborhood search for dynamic multi-depot electric vehicle routing problems}, author={Movahedkor, Narges and Shahbazian, Reza and Guerriero, Francesca}, journal={Expert Systems with Applications}, volume={321}, pages={132238}, year={2026}, publisher={Elsevier}, doi={10.1016/j.eswa.2026.132238}}"
+  },
+  {
+    "title": "Explainable Hierarchical Swin Transformer for Multi-Scale Breast Cancer Histopathology Classification",
+    "authors": "Narges Movahedkor, Reza Shahbazian, and Irina Trubitsyna.",
+    "journal": "Studies in Health Technology and Informatics",
+    "year": 2026,
+    "doi": "10.3233/shti260120",
+    "code": "",
+    "bib": "@article{movahedkor2026swin, title={Explainable Hierarchical Swin Transformer for Multi-Scale Breast Cancer Histopathology Classification}, author={Movahedkor, Narges and Shahbazian, Reza and Trubitsyna, Irina}, journal={Studies in Health Technology and Informatics}, volume={336}, pages={118--122}, year={2026}, doi={10.3233/shti260120}}"
+  },
+  {
+    "title": "Joint explainable and fair AI in healthcare",
+    "authors": "Reza Shahbazian, Irina Trubitsyna, and Seyedeh Leili Mirtaheri.",
+    "journal": "BMC Medical Informatics and Decision Making",
+    "year": 2025,
+    "doi": "10.1186/s12911-025-03233-y",
+    "code": "https://github.com/ShahbazianR/AL-EGL",
+    "bib": "@article{Shahbazian2025, author = {Shahbazian, Reza and Trubitsyna, Irina and Mirtaheri, Seyedeh Leili}, title = {Joint explainable and fair AI in healthcare}, journal = {BMC Medical Informatics and Decision Making}, year = {2025}, volume = {25}, number = {1}, pages = {403}, doi = {10.1186/s12911-025-03233-y}}"
+  },
+  {
+    "title": "Knowledge-guided hybrid deep reinforcement learning for the dynamic multi-depot electric vehicle routing problem",
+    "authors": "Reza Shahbazian, Alessia Ciacco, Giusy Macrina, and Francesca Guerriero.",
+    "journal": "Computers & Operations Research",
+    "year": 2025,
+    "doi": "10.1016/j.cor.2025.107217",
+    "code": "https://github.com/ShahbazianR/VRP",
+    "bib": "@article{shahbazian2025knowledge, title={Knowledge-guided hybrid deep reinforcement learning for the dynamic multi-depot electric vehicle routing problem}, author={Shahbazian, Reza and Ciacco, Alessia and Macrina, Giusy and Guerriero, Francesca}, journal={Computers \\& Operations Research}, volume={184}, pages={107217}, year={2025}, publisher={Elsevier}, doi={10.1016/j.cor.2025.107217}}"
+  },
+  {
+    "title": "Cybersecurity in the age of generative AI: A systematic taxonomy of AI-powered vulnerability assessment and risk management",
+    "authors": "Seyedeh Leili Mirtaheri, Narges Movahed, Reza Shahbazian, Valerio Pascucci, and Andrea Pugliese.",
+    "journal": "Future Generation Computer Systems",
+    "year": 2026,
+    "doi": "10.1016/j.future.2025.108107",
+    "code": "",
+    "bib": "@article{mirtaheri2026cybersecurity, title={Cybersecurity in the age of generative AI: A systematic taxonomy of AI-powered vulnerability assessment and risk management}, author={Mirtaheri, Seyedeh Leili and Movahed, Narges and Shahbazian, Reza and Pascucci, Valerio and Pugliese, Andrea}, journal={Future Generation Computer Systems}, volume={175}, pages={108107}, year={2026}, publisher={Elsevier}, doi={10.1016/j.future.2025.108107}}"
+  }
+]
